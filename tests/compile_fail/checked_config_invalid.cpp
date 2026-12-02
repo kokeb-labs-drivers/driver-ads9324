@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file checked_config_invalid.cpp
  * @brief Must NOT compile: a `CheckedConfig` runs `Validate()` at build time.

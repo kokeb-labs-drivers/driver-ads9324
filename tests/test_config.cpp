@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file test_config.cpp
  * @brief Configuration writes: the bank layout, the shadow, minimal traffic,

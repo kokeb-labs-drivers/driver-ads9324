@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file gpio_get_returns_void.cpp
  * @brief Must NOT compile: `GpioGet()` must return `bool`, so that a failed pin

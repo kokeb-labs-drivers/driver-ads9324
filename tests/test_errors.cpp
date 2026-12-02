@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file test_errors.cpp
  * @brief Which errors the driver returns (T25): the chip's own, and that `Crc`

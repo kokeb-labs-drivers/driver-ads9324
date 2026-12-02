@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file test_readout.cpp
  * @brief Conversion and data readout against the chip model: lanes, word

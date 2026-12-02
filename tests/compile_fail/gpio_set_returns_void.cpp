@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file gpio_set_returns_void.cpp
  * @brief Must NOT compile: an optional hook with the wrong signature is

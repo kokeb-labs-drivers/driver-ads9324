@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-ads9324 authors
 """Check docs/coverage-matrix.md against the code.
 
 Fails (exit 1) when a symbol the matrix cites in its API column is not in inc/, src/ or docs/hardware.yml, when a test

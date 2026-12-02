@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file test_review.cpp
  * @brief Tests that pin the reply position, reply validity, unseen resets, result pulses and

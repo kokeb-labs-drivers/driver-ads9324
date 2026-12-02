@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file test_support.hpp
  * @brief Helpers shared by the host tests: a driver on the full mock port,

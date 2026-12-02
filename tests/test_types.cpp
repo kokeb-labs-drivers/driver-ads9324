@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file test_types.cpp
  * @brief The pure part of the driver: errors, enumerations, Validate(), frame
