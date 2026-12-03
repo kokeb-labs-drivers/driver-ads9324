@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file test_features.cpp
  * @brief Window comparator, alarm pin, digital filters, ADC calibration, power

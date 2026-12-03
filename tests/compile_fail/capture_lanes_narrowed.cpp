@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file capture_lanes_narrowed.cpp
  * @brief Must NOT compile: a `CaptureLanes()` with a 16-bit length would

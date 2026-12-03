@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file hook_narrowed_parameter.cpp
  * @brief Must NOT compile: a Transfer hook with a narrower length would

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file host_ads9324_port.hpp
  * @brief The host port: the driver's hooks over a simulated ADS9324, so the

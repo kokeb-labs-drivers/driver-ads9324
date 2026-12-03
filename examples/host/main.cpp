@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file main.cpp
  * @brief The ADS9324 driver on your PC: start a simulated chip, read all 16

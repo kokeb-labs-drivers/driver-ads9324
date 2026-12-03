@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file ads9324_basic_example.cpp
  * @brief Initialise the ADS9324 from the menuconfig values and log the 16 channels twice a second.

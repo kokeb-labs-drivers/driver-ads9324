@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file daisy_chain_checked.cpp
  * @brief Must NOT compile: the daisy chain is out of scope, so a

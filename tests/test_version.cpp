@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-ads9324 authors
 /**
  * @file test_version.cpp
  * @brief The version getters follow the generated ads9324_version.h, so they
