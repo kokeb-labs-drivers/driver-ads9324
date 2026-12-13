@@ -2,7 +2,7 @@
  * @file ads9324_kconfig.hpp
  * @brief Optional ESP-IDF layer: a `Config` built from the `CONFIG_ADS9324_*`
  * Kconfig options.
- * @copyright Copyright (c) 2026 The driver-ads9324 authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details

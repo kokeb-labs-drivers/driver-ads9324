@@ -2,7 +2,7 @@
  * @file ads9324_encode.hpp
  * @brief Pure register encoding: a `Config` becomes the register image the
  * driver writes, and a data frame becomes a `Frame`.
- * @copyright Copyright (c) 2026 The driver-ads9324 authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details

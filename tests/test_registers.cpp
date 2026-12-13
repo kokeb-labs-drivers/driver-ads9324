@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ads9324 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_registers.cpp
  * @brief The register map against the model: 116 registers, reset values,

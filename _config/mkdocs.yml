@@ -15,7 +15,7 @@ site_name: ADS9324 Driver
 site_description: >-
   C++20 driver for the TI ADS9324 16-channel, 16-bit, 1 MSPS simultaneous-sampling SAR ADC with integrated PGA and SPI interface
 repo_url: https://github.com/kokeb-labs-drivers/driver-ads9324
-copyright: Copyright (c) 2026 The driver-ads9324 authors
+copyright: Copyright (c) 2026 Kokeb Labs
 docs_dir: ../docs
 # Repository knowledge pages, managed by the template: read in the repository, linked from the skills, not in the site.
 not_in_nav: |

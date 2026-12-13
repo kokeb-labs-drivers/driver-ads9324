@@ -1,7 +1,7 @@
 /**
  * @file ads9324.ipp
  * @brief ADS9324 driver implementation, included by `ads9324.hpp`.
- * @copyright Copyright (c) 2026 The driver-ads9324 authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * Section numbers refer to the ADS9324 datasheet (SBASB22, December 2025).
