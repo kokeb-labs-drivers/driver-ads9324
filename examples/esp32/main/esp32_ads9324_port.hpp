@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ads9324 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file esp32_ads9324_port.hpp
  * @brief ESP-IDF port for the ADS9324 driver: spi_master for the bus and the data on SDOUT, GPIO

@@ -2,7 +2,7 @@
  * @file ads9324_registers.hpp
  * @brief ADS9324 register map: banks, addresses, bit fields, reset values and
  * the channel layout (datasheet section 8).
- * @copyright Copyright (c) 2026 The driver-ads9324 authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details

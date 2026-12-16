@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ads9324 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file log_returns_int.cpp
  * @brief Must NOT compile: the optional `Log()` hook is `void Log(LogLevel,

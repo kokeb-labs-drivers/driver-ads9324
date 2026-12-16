@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ads9324 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file exact_hook_non_class.cpp
  * @brief Must NOT compile: `detail::ExactHook` matches hooks of a port class

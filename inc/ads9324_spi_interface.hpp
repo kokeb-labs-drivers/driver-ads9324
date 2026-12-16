@@ -3,7 +3,7 @@
  * @file ads9324_spi_interface.hpp
  * @brief The port of the ADS9324 driver: the CRTP base, its pin enums, the `SpiPort` concept and
  * the 24-bit register framing.
- * @copyright Copyright (c) 2026 The driver-ads9324 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver never calls an SDK. It calls hooks on a class you derive from

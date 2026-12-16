@@ -1,7 +1,7 @@
 /**
  * @file ads9324.hpp
  * @brief ADS9324 driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-ads9324 authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details

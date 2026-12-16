@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ads9324 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file mock_ads9324.hpp
  * @brief An independent model of the ADS9324 and the mock ports that put it on

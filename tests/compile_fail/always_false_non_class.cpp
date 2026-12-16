@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-ads9324 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file always_false_non_class.cpp
  * @brief Must NOT compile: `detail::kAlwaysFalse` depends on a class (the port

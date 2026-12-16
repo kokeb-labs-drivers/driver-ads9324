@@ -2,7 +2,7 @@
  * @file ads9324_detail.hpp
  * @brief Compile-time helpers of the ADS9324 driver: typed integer literals,
  * exact hook matching, typed register fields and enumeration checks.
- * @copyright Copyright (c) 2026 The driver-ads9324 authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details

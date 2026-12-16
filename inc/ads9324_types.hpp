@@ -2,7 +2,7 @@
  * @file ads9324_types.hpp
  * @brief Public types of the ADS9324 driver: errors, `Result<T>`, enumerations,
  * configuration, the data frame and the pure helpers that decode it.
- * @copyright Copyright (c) 2026 The driver-ads9324 authors.
+ * @copyright Copyright (c) 2026 Kokeb Labs.
  * SPDX-License-Identifier: MIT
  *
  * @details
