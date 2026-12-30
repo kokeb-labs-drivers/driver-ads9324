@@ -76,7 +76,7 @@
 
 
     
-  <link rel="stylesheet" href="../assets/kokeb/kokeb.css">
+  <link rel="stylesheet" href="../assets/kokeb/kokeb.css"><link rel="stylesheet" href="../assets/kokeb/kb-learn.css">
 
     
       
@@ -1019,7 +1019,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from the umbrella header in inc/. The core turns each call into register reads and writes and hands them to the port contract (the CRTP base in inc/*_interface.hpp), which forwards them, at compile time, to the hooks of the port class you write; your port moves the bytes on the bus. The notes on the right say which layers stay the same on every MCU and which one you write. A library without a port contract has only the first two layers.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324.hpp"><code>inc/ads9324.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324_spi_interface.hpp"><code>inc/ads9324_spi_interface.hpp</code></a> <code>SpiInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324.hpp"><code>inc/ads9324.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324_spi_interface.hpp"><code>inc/ads9324_spi_interface.hpp</code></a> <code>SpiInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
 </details>
 <h2 id="layers">Layers<a class="headerlink" href="#layers" title="Permanent link">&para;</a></h2>
 <table>
@@ -1033,22 +1033,22 @@
 <tbody>
 <tr>
 <td>Core</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324.hpp"><code>inc/ads9324.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/src/ads9324.ipp"><code>src/ads9324.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324.hpp"><code>inc/ads9324.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/src/ads9324.ipp"><code>src/ads9324.ipp</code></a></td>
 <td>Lifecycle, setters, conversions, calibration, standby, errors</td>
 </tr>
 <tr>
 <td>Types and encoding</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324_types.hpp"><code>inc/ads9324_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324_encode.hpp"><code>inc/ads9324_encode.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324_types.hpp"><code>inc/ads9324_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324_encode.hpp"><code>inc/ads9324_encode.hpp</code></a></td>
 <td><code>Error</code>, <code>Result&lt;T&gt;</code>, <code>Config</code> and <code>Validate()</code>; the pure, constexpr <code>Encode()</code> of a <code>Config</code> into registers; the frame decoder</td>
 </tr>
 <tr>
 <td>Registers</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324_registers.hpp"><code>inc/ads9324_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324_registers.hpp"><code>inc/ads9324_registers.hpp</code></a></td>
 <td>The three banks, 116 registers, fields, reset values, the channel-to-register mapping</td>
 </tr>
 <tr>
 <td>Port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324_spi_interface.hpp"><code>inc/ads9324_spi_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324_spi_interface.hpp"><code>inc/ads9324_spi_interface.hpp</code></a></td>
 <td>The CRTP base, <code>CtrlPin</code> and <code>GpioSignal</code>, the <code>SpiPort</code> concept, the 24-bit register framing</td>
 </tr>
 <tr>
@@ -1058,7 +1058,7 @@
 </tr>
 <tr>
 <td>Kconfig layer</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324_kconfig.hpp"><code>inc/ads9324_kconfig.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324_kconfig.hpp"><code>inc/ads9324_kconfig.hpp</code></a></td>
 <td>Optional: a <code>Config</code> from ESP-IDF menuconfig</td>
 </tr>
 </tbody>
@@ -1089,6 +1089,28 @@ call succeeded. With <code>Verify::ReadBack</code> each written register is read
 <p>Participants, left to right: Your code, ADS9324<Port> and Your port. The steps run from top to bottom. Your code sends MeasureOnce() to ADS9324<Port>. ADS9324<Port> sends GpioSet(Convst, ACTIVE) to Your port. ADS9324<Port> sends GpioSet(Convst, INACTIVE) to Your port. A note over ADS9324<Port> says: the falling edge samples all 16 channels. ADS9324<Port> sends GpioGet(DrdyAlarm) or DelayUs(1.25 us) to Your port. ADS9324<Port> sends Transfer(zeros, rx, N bytes) to Your port. Your port returns true, N bytes to ADS9324<Port>. A note over ADS9324<Port> says: derandomize, DIAG, codes to microvolts. ADS9324<Port> returns Result<Frame> to Your code.</p>
 <p>Drawn from: <a href="../model/one-call-through-the-layers.seq.yml"><code>docs/model/one-call-through-the-layers.seq.yml</code></a>.</p>
 </details>
+<details class="kb-figure-steps">
+<summary>Step through this figure</summary>
+<div class="kb-walk">
+<ol class="kb-stack" id="kb-seq-one-call-through-the-layers-1" aria-label="Participants of the figure">
+<li data-layer="app"><span><b>Your code</b></span></li>
+<li data-layer="core"><span><b>ADS9324&lt;Port&gt;</b></span></li>
+<li data-layer="port"><span><b>Your port</b></span></li>
+</ol>
+<div class="kb-tour" data-stack="kb-seq-one-call-through-the-layers-1">
+<div class="kb-tour__step" data-layer="app core"><p><strong>Your code</strong> calls <strong>ADS9324&lt;Port&gt;</strong>: <code>MeasureOnce()</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>ADS9324&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>GpioSet(Convst, ACTIVE)</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>ADS9324&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>GpioSet(Convst, INACTIVE)</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>ADS9324&lt;Port&gt;</strong> and <strong>Your port</strong>: the falling edge samples all 16 channels</p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>ADS9324&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>GpioGet(DrdyAlarm) or DelayUs(1.25 us)</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>ADS9324&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>Transfer(zeros, rx, N bytes)</code></p></div>
+<div class="kb-tour__step" data-layer="port core"><p><strong>Your port</strong> answers <strong>ADS9324&lt;Port&gt;</strong> with <code>true, N bytes</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>ADS9324&lt;Port&gt;</strong> and <strong>Your port</strong>: derandomize, DIAG, codes to microvolts</p></div>
+<div class="kb-tour__step" data-layer="core app"><p><strong>ADS9324&lt;Port&gt;</strong> answers <strong>Your code</strong> with <code>Result&lt;Frame&gt;</code></p></div>
+</div>
+</div>
+</details>
+
 <h2 id="design-choices">Design choices<a class="headerlink" href="#design-choices" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>CRTP, not virtual functions.</strong> The port is a template parameter constrained by the <code>SpiPort</code> concept, so every
@@ -1117,23 +1139,23 @@ call succeeded. With <code>Verify::ReadBack</code> each written register is read
 <tbody>
 <tr>
 <td>The public API</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324.hpp"><code>inc/ads9324.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324.hpp"><code>inc/ads9324.hpp</code></a></td>
 </tr>
 <tr>
 <td>How a call is implemented</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/src/ads9324.ipp"><code>src/ads9324.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/src/ads9324.ipp"><code>src/ads9324.ipp</code></a></td>
 </tr>
 <tr>
 <td>Register addresses, fields and the bank mapping</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324_registers.hpp"><code>inc/ads9324_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324_registers.hpp"><code>inc/ads9324_registers.hpp</code></a></td>
 </tr>
 <tr>
 <td>How a <code>Config</code> becomes registers and a frame becomes codes</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324_encode.hpp"><code>inc/ads9324_encode.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324_encode.hpp"><code>inc/ads9324_encode.hpp</code></a></td>
 </tr>
 <tr>
 <td>The port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f048b164e39daf04a6881efbe92b41e301da72c4/inc/ads9324_spi_interface.hpp"><code>inc/ads9324_spi_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-ads9324/blob/f556b674c765bab3cc12207dae2192f2cda057a3/inc/ads9324_spi_interface.hpp"><code>inc/ads9324_spi_interface.hpp</code></a></td>
 </tr>
 </tbody>
 </table>
@@ -1260,7 +1282,7 @@ call succeeded. With <code>Verify::ReadBack</code> each written register is read
   
       <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
       
-    <script>
+    <script defer src="../assets/kokeb/kb-learn.js"></script><script>
     (function () {
       function fix() {
         var buttons = document.querySelectorAll(".md-version__current");
