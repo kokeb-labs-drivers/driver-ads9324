@@ -6,6 +6,12 @@ version bump (a minor bump before 1.0).
 
 ## [Unreleased]
 
+### Breaking
+
+- A `CaptureLanes()`, `GpioGet()`, `GpioSet()` or `Log()` hook with the wrong parameters is a compile error. It was
+  taken for a missing hook and never called. A port with such a member under a hook's name must correct its
+  signature or rename it.
+
 ### Added
 
 - ADS9324 driver, first version: start-up and reset with an identity check, the three register banks (the AIN9 to
