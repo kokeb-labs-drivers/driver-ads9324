@@ -60,6 +60,32 @@ static_assert(!reg::IsShadowed(reg::Bank::Common, reg::kGenCfg1));
 // NOLINTNEXTLINE(clang-analyzer-optin.core.EnumCastOutOfRange): not an enumerator, on purpose
 static_assert(ads9324::AverageFactor(static_cast<ads9324::AverageLength>(12)) == 1U);
 
+// The longest data-ready timeout and glitch filter are accepted, one more is not.
+constexpr Error ValidateReadyTimeout(uint32_t us) {
+  ads9324::Sampling s{};
+  s.ready_timeout_us = us;
+  return ads9324::detail::ValidateSampling(s);
+}
+static_assert(ValidateReadyTimeout(ads9324::kReadyTimeoutMaxUs) == Error::Ok);
+static_assert(ValidateReadyTimeout(ads9324::kReadyTimeoutMaxUs + 1U) != Error::Ok);
+
+constexpr Error ValidateGlitch(uint8_t glitch) {
+  ads9324::Config c{};
+  c.window_glitch[0] = glitch;
+  return ads9324::detail::ValidateExtras(c);
+}
+static_assert(ValidateGlitch(ads9324::kGlitchMax) == Error::Ok);
+static_assert(ValidateGlitch(ads9324::kGlitchMax + 1U) != Error::Ok);
+
+// Defaults: a test pattern carries the channel index, nothing is offset or corrected.
+static_assert(ads9324::TestPattern{}.index_insertion);
+static_assert(ads9324::Window{}.hysteresis == 0U);
+static_assert(ads9324::Input{}.gain == 0);
+
+// Without a digital filter one conversion start makes one result.
+static_assert(ads9324::ResultsPerOutput(ads9324::Filter{}) == 1U);
+static_assert(ads9324::PulsesPerResult(ads9324::Filter{}) == 1U);
+
 /// BANK_SEL writes logged since the log was last cleared.
 int BankSelects(const Ads9324Model& chip) {
   int n = 0;
@@ -131,4 +157,20 @@ TEST_CASE("The SYSREF edges are more than one CONVST period apart") {
   const uint64_t before = rig.port.state.delays_us;
   REQUIRE(rig.drv.ApplyConfig(c).ok());
   CHECK(rig.port.state.delays_us - before >= 11U); // one wait, longer than a period
+}
+
+TEST_CASE("A reset that fails leaves the driver uninitialised") {
+  Rig rig;
+  REQUIRE(rig.Init());
+  rig.Chip().knobs.stuck_sdout = true;
+  CHECK(!rig.drv.Reset(ads9324::ResetKind::Software).ok());
+  rig.Chip().knobs.stuck_sdout = false;
+  CHECK_EQ(rig.drv.MeasureOnce().error, Error::NotInitialized);
+}
+
+TEST_CASE("A calibration on a dead reply line is not reported as done") {
+  Rig rig;
+  REQUIRE(rig.Init());
+  rig.Chip().knobs.stuck_sdout = true;
+  CHECK(!rig.drv.RunAdcCalibration().ok());
 }
