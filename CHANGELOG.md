@@ -14,6 +14,9 @@ version bump (a minor bump before 1.0).
 
 ### Added
 
+- Tests of the register and table values, limits and edges. Mutation testing is now a check of the CI gate at
+  the standard level (80 % kill rate); mutants that cannot change behaviour are listed with their reason in
+  `_config/mutation-equivalents.yml`.
 - ADS9324 driver, first version: start-up and reset with an identity check, the three register banks (the AIN9 to
   AIN16 bank is laid out in reverse order and is mapped per channel), per-channel range, input type, bandwidth,
   offset, gain, phase delay and window, data readout on 1, 2, 4 or 8 lanes with 16- or 24-bit words, the DIAG

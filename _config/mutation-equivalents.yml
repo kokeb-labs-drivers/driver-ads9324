@@ -1,0 +1,76 @@
+---
+# Mutants that cannot change what the unit tests observe, each with its reason (ci-tools ru-mutation,
+# `equivalents_file`). An id that no longer matches a mutant fails the run: remove it with the code.
+equivalent:
+  - id: m-86559c68b5ad
+    reason: "ads9324.hpp:44 lcr-or: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-355827c1205d
+    reason: "ads9324.hpp:55 lcr-or: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-5ffb1f81ff4c
+    reason: "ads9324.hpp:68 const: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-77552724d39b
+    reason: "ads9324.hpp:68 lcr-or: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-9e67ec9a6105
+    reason: "ads9324.hpp:68 const: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-7f6856237a53
+    reason: "ads9324.hpp:80 lcr-or: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-e3581df810c7
+    reason: "ads9324.hpp:90 lcr-or: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-ada6fa570666
+    reason: "ads9324.hpp:215 neg: edits a static_assert that still holds: no code is generated from it"
+  - id: m-073fbd591fc5
+    reason: "ads9324_detail.hpp:102 lcr-and: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-3b73ddacf0c8
+    reason: "ads9324_detail.hpp:164 ror-gt: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-54a9aedd10ae
+    reason: "ads9324_detail.hpp:164 const: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-95d31846cdcb
+    reason: "ads9324_detail.hpp:164 ror-lt: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-0baa459ddc78
+    reason: "ads9324_encode.hpp:283 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-a13be4dea89d
+    reason: "ads9324_encode.hpp:286 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-dc144b91309d
+    reason: "ads9324_encode.hpp:287 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-9e0e27582192
+    reason: "ads9324_registers.hpp:455 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-1e9550cd23c4
+    reason: "ads9324_registers.hpp:456 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-2f0fbec69d21
+    reason: "ads9324_registers.hpp:463 aor-add: edits a static_assert that still holds: no code is generated from it"
+  - id: m-0dbefc97f4d2
+    reason: "ads9324_registers.hpp:466 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-280e6a833025
+    reason: "ads9324_registers.hpp:466 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-451a0fc6bc03
+    reason: "ads9324_registers.hpp:467 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-a62c6a453f3d
+    reason: "ads9324_registers.hpp:467 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-0d6357fddcf3
+    reason: "ads9324_registers.hpp:468 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-ac8f352855fd
+    reason: "ads9324_registers.hpp:468 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-44c1f49ca0a3
+    reason: "ads9324_registers.hpp:469 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-f571e8d5c86c
+    reason: "ads9324_registers.hpp:469 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-f0144600bb91
+    reason: "ads9324_registers.hpp:470 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-d444462624e1
+    reason: "ads9324_registers.hpp:473 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-f2d51c1ab639
+    reason: "ads9324_registers.hpp:473 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-65899a2485fa
+    reason: "ads9324_registers.hpp:475 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-0d33e844d0fe
+    reason: "ads9324_registers.hpp:476 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-366f538bbdf9
+    reason: "ads9324_spi_interface.hpp:127 lcr-and: edits a compile-time constraint: every program that still compiles is unchanged; what it must reject is checked by tests/compile_fail, which the mutation run does not build"
+  - id: m-9c7566f453a8
+    reason: "ads9324_types.hpp:1078 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-c21386628eb8
+    reason: "ads9324_types.hpp:1078 const: edits a static_assert that still holds: no code is generated from it"
+  - id: m-efc6607f3071
+    reason: "ads9324_types.hpp:1078 lcr-and: edits a static_assert that still holds: no code is generated from it"
+  - id: m-cfacc68fefcc
+    reason: "ads9324_types.hpp:1079 lcr-and: edits a static_assert that still holds: no code is generated from it"
